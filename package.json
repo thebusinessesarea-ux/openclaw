@@ -1834,17 +1834,17 @@
     "markdown-it": "14.1.1",
     "node-edge-tts": "1.2.10",
     "openai": "6.38.0",
-    "pdfjs-dist": "5.7.284",
+    "pdfjs-dist": "6.2.108",
     "playwright-core": "1.60.0",
     "qrcode": "1.5.4",
     "quickjs-wasi": "2.2.0",
-    "tar": "7.5.15",
+    "tar": "7.5.21",
     "tokenjuice": "0.7.1",
     "tree-sitter-bash": "0.25.1",
     "tslog": "4.10.2",
     "typebox": "1.1.38",
     "typescript": "6.0.3",
-    "undici": "8.3.0",
+    "undici": "8.9.0",
     "web-push": "3.6.7",
     "web-tree-sitter": "0.26.9",
     "ws": "8.20.1",
@@ -1877,7 +1877,7 @@
     "vitest": "4.1.7"
   },
   "optionalDependencies": {
-    "sharp": "0.34.5",
+    "sharp": "0.35.4",
     "sqlite-vec": "0.1.9"
   },
   "overrides": {
